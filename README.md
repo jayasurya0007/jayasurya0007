@@ -5,7 +5,7 @@ I'm **Jayasurya R**, a passionate full-stack and blockchain developer.
 I enjoy building scalable web applications and decentralized systems. I love solving DSA problems, participating in hackathons, and contributing to open source.  
 I've developed and maintained **10+ public repositories** across full-stack, Web3, and AI domains. 
 
-🌐 Portfolio: [jayasuryar.xyz](https://jayasuryar.xyz)
+🌐 Portfolio: [rjsurya.tech](https://rjsurya.tech)
 
 ---
 ## 🚀 My Tech Stack
